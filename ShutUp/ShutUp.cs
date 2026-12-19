@@ -13,7 +13,7 @@ internal class ShutUp : BaseUnityPlugin
 {
     public const string PluginGUID = "orax.ShutUp";
     public const string PluginName = "ShutUp";
-    public const string PluginVersion = "0.1.0";
+    public const string PluginVersion = "0.2.0";
 
     internal static ManualLogSource Log;
 
